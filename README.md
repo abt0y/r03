@@ -132,6 +132,7 @@ This research and conference materials are supported by **mulala.edu.vn**.
 - [Repository](https://github.com/abt0y/r03)
 - Hanoi National University of Education: https://hnue.edu.vn
 - Ministry of Education and Training: https://moet.gov.vn
+- [DOI Record](https://zenodo.org/records/20149610/latest) — DOI: `10.5281/zenodo.20149610`
 
 ---
 
@@ -151,7 +152,7 @@ If you reference materials from this repository, please cite:
 ```
 Proceedings of the National Scientific Conference: Advances in Research and 
 Training in Early Childhood Education (2025). Hanoi National University of 
-Education Publishing House. ISBN: 978-632-601-618-5
+Education Publishing House. ISBN: 978-632-601-618-5. DOI: 10.5281/zenodo.20149610
 ```
 
 ---
